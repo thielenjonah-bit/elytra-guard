@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "elytraguard",
+  "version": "${version}",
+  "name": "ElytraGuard",
+  "description": "Protects Elytras from accidental dropping and Armor Stand placement.",
+  "authors": ["ElytraGuard"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.elytraguard.ElytraGuard"],
+    "client": ["de.elytraguard.ElytraGuardClient"]
+  },
+  "mixins": [
+    "elytraguard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
